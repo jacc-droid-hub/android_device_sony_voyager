@@ -18,3 +18,8 @@ ro.vendor.recovery.usb.adb.pid=0x31F7
 # mass storage build their product IDs from it. No stock ID is known
 # for this phone, so it reuses the XA2's (from nile-common's stock rc).
 ro.vendor.usb.pid_suffix=1F7
+
+# XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
+ro.vendor.xperiaparts.stock_density=420
+# XperiaParts: the panel's real density (~402 ppi), offered next to stock in the density switch
+ro.vendor.xperiaparts.panel_density=400
