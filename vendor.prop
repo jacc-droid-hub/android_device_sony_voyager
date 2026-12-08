@@ -6,3 +6,15 @@ ro.semc.version.sw=1315-1734
 ro.semc.version.sw_revision=50.2.A.3.55
 ro.semc.version.sw_type=user
 ro.semc.version.sw_variant=GLOBAL-A2
+
+# XperiaParts: the single stock charge voltage (fg-gen3-batterydata-voyager-send-4350mv), shown in Battery
+ro.vendor.xperiaparts.aging.max_mv=4350
+
+# Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
+ro.vendor.recovery.usb.vid=0x0FCE
+ro.vendor.recovery.usb.adb.pid=0x31F7
+
+# Sony USB product ID suffix (0x<mode>1F7): nile-common's USB configs and XperiaParts USB
+# mass storage build their product IDs from it. No stock ID is known
+# for this phone, so it reuses the XA2's (from nile-common's stock rc).
+ro.vendor.usb.pid_suffix=1F7
