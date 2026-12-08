@@ -38,5 +38,7 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 # inherit from the proprietary version
 -include vendor/sony/voyager/BoardConfigVendor.mk
 
-# Modem switcher default config (device/sony/nile-common/modem)
+# Modem switcher default config (device/sony/nile-common/modem). Both the single- and the
+# dual-SIM (_dsds_) sets ship; CustomizationSelector offers the one matching the SIM slots and
+# maps this default to its counterpart in the other set.
 NILE_MODEM_DEFAULT_CONFIG := amss_fsg_voyager_dsds_tar.mbn

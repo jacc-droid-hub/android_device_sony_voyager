@@ -44,6 +44,7 @@ PRODUCT_COPY_FILES += \
 # Modem config overrides: customization ids whose shared modem.conf names a variant
 # this device's modem configs call something else
 PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/config/modem/134/modem.conf:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/134/modem.conf \
     $(LOCAL_PATH)/config/modem/310/modem.conf:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/310/modem.conf
 
 # Inherit from nile-common
