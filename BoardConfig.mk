@@ -37,3 +37,6 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # inherit from the proprietary version
 -include vendor/sony/voyager/BoardConfigVendor.mk
+
+# Modem switcher default config (device/sony/nile-common/modem)
+NILE_MODEM_DEFAULT_CONFIG := amss_fsg_voyager_dsds_tar.mbn
