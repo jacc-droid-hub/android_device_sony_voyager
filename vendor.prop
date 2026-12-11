@@ -1,12 +1,3 @@
-# SEMC
-ro.semc.product.model=H4413
-ro.semc.version.fs=GENERIC
-ro.semc.version.fs_revision=50.2.A.3.55
-ro.semc.version.sw=1315-1734
-ro.semc.version.sw_revision=50.2.A.3.55
-ro.semc.version.sw_type=user
-ro.semc.version.sw_variant=GLOBAL-A2
-
 # XperiaParts: the single stock charge voltage (fg-gen3-batterydata-voyager-send-4350mv), shown in Battery
 ro.vendor.xperiaparts.aging.max_mv=4350
 

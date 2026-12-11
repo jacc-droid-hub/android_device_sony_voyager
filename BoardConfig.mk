@@ -33,6 +33,7 @@ TARGET_KERNEL_CONFIG := voyager_defconfig
 BOARD_HAS_MIRROR_MACADDRESS := true
 
 # Properties
+TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # inherit from the proprietary version
