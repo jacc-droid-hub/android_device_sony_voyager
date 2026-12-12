@@ -13,3 +13,8 @@ ro.vendor.usb.pid_suffix=1FE
 ro.vendor.xperiaparts.stock_density=420
 # XperiaParts: the panel's real density (~402 ppi), offered next to stock in the density switch
 ro.vendor.xperiaparts.panel_density=400
+
+# USB: stock PTP IDs
+ro.vendor.usb.ptp.vid=0x18d1
+ro.vendor.usb.ptp.pid=0x4ee5
+ro.vendor.usb.ptp_adb.pid=0x4ee6

@@ -192,4 +192,7 @@
     <integer-array name="config_keyboardTapVibePattern">
         <item>60</item>
     </integer-array>
+
+    <!-- Stock value: the display blanks itself when leaving doze -->
+    <bool name="config_displayBlanksAfterDoze">true</bool>
 </resources>
