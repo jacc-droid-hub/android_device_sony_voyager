@@ -3,12 +3,11 @@ ro.vendor.xperiaparts.aging.max_mv=4350
 
 # Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
 ro.vendor.recovery.usb.vid=0x0FCE
-ro.vendor.recovery.usb.adb.pid=0x31F7
+ro.vendor.recovery.usb.adb.pid=0x31FE
 
-# Sony USB product ID suffix (0x<mode>1F7): nile-common's USB configs and XperiaParts USB
-# mass storage build their product IDs from it. No stock ID is known
-# for this phone, so it reuses the XA2's (from nile-common's stock rc).
-ro.vendor.usb.pid_suffix=1F7
+# Sony USB product ID suffix (0x<mode>1FE): nile-common's USB configs and XperiaParts USB
+# mass storage build their product IDs from it. Stock H4413 uses 1FE.
+ro.vendor.usb.pid_suffix=1FE
 
 # XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
 ro.vendor.xperiaparts.stock_density=420
