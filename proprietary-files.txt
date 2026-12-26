@@ -10,7 +10,7 @@ vendor/etc/acdbdata/Sony/Sony_ganges_Headset_cal.acdb
 vendor/etc/acdbdata/Sony/Sony_ganges_Speaker_cal.acdb
 vendor/etc/acdbdata/Sony/workspaceFile_Sony_ganges.qwsp
 
-# Camera
+# Camera (libmmcamera2_imglib_modules.so, libmmcamera_imglib.so from H4413 50.2.A.3.65)
 vendor/lib/hw/camera.sdm660.so
 vendor/lib/libarcimageprocess.so
 vendor/lib/libarcsoft_antishaking.so
@@ -42,7 +42,7 @@ vendor/lib/libmmcamera2_c2d_module.so
 vendor/lib/libmmcamera2_cpp_module.so
 vendor/lib/libmmcamera2_frame_algorithm.so
 vendor/lib/libmmcamera2_iface_modules.so
-vendor/lib/libmmcamera2_imglib_modules.so
+vendor/lib/libmmcamera2_imglib_modules.so|1cdd446609be93d68c6869b6657ea5bcff46dfb6
 vendor/lib/libmmcamera2_is.so
 vendor/lib/libmmcamera2_isp_modules.so
 vendor/lib/libmmcamera2_mct.so
@@ -66,7 +66,7 @@ vendor/lib/libmmcamera_faceproc2.so
 vendor/lib/libmmcamera_hdr_gb_lib.so
 vendor/lib/libmmcamera_hvx_add_constant.so
 vendor/lib/libmmcamera_hvx_grid_sum.so
-vendor/lib/libmmcamera_imglib.so
+vendor/lib/libmmcamera_imglib.so|080cbb0fa2895009d05e43a3c65d1a963889f426
 vendor/lib/libmmcamera_imglib_faceproc_adspstub.so
 vendor/lib/libmmcamera_interface.so
 vendor/lib/libmmcamera_paaf_lib.so
